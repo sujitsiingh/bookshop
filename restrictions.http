@@ -1,0 +1,23 @@
+###
+GET http://localhost:4004/odata/v4/catalog/Authors
+
+###
+GET http://localhost:4004/odata/v4/catalog/Books
+
+###
+POST http://localhost:4004/odata/v4/catalog/Authors
+Content-Type: application/json
+
+{"ID": 132, "name": "Enlighting Thoughts"}
+
+###
+POST http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{"ID": 212, "title": "Daily Digest", "stock": 7, "author_ID": 121}
+
+
+###
+GET http://localhost:4004/odata/v4/catalog/Authors?$expand=books
+// it shows one author has how many books.
+

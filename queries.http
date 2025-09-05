@@ -1,0 +1,14 @@
+GET http://localhost:4004/odata/v4/catalog/Books
+
+###
+POST http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{"ID": 10, "title": "This is CAP Book"}
+
+###
+POST http://localhost:4004/odata/v4/catalog/Orders
+Content-Type: application/json
+
+{"ID": "53edd102-f441-46a6-a2a8-729e9c5fc901", "book_ID": 201, "quantity": 5}
+
